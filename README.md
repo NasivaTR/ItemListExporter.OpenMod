@@ -46,6 +46,18 @@ Running a modded Unturned server makes it hard to keep track of hundreds or thou
 
 ## Installation
 
+### Option 1: OpenMod Console (Recommended)
+
+Run the following command in your server console or RCon:
+
+```text
+openmod install ItemListExporter.OpenMod
+```
+
+*(You can also use the short alias `om install ItemListExporter.OpenMod`, then run `openmod reload` or restart your server.)*
+
+### Option 2: Manual Installation
+
 1. Download **`ItemListExporter.OpenMod.dll`** from the **[Releases](https://github.com/NasivaTR/ItemListExporter.OpenMod/releases/latest)** page (or [`release/`](./release)).
 2. Place it inside your OpenMod plugins folder:
    ```text

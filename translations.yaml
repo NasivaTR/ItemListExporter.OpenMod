@@ -1,0 +1,6 @@
+commands:
+  exportitems:
+    started: "Exporting item list..."
+    success: "Exported {Total} items ({Vanilla} vanilla, {Workshop} workshop)."
+    already_running: "An export is already in progress."
+    failed: "Export failed: {Error}"

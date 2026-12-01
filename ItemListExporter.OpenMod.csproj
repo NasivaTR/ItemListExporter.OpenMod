@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ItemListExporter.OpenMod</AssemblyName>
+    <RootNamespace>ItemListExporter.OpenMod</RootNamespace>
+    <PackageId>ItemListExporter.OpenMod</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Nasiva</Authors>
+    <Description>Lightweight OpenMod plugin for Unturned that exports all loaded Vanilla and Steam Workshop items to TXT, CSV, Workshop Mods List, and a modern 2-tab Basic/Advanced HTML catalog, with optional Discord Webhook embeds.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>$(NoWarn);NU1701</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="config.yaml" />
+    <EmbeddedResource Include="translations.yaml" />
+    <EmbeddedResource Include="Resources\catalog.html" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenMod.Unturned" Version="3.8.10" ExcludeAssets="runtime" />
+    <PackageReference Include="RestoreMonarchy.UnturnedRedist" Version="3.26.3.16" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+</Project>

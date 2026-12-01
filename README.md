@@ -97,6 +97,11 @@ openmod install ItemListExporter.OpenMod
 
 ---
 
+## Support & Contact
+
+- **Discord:** `nasiva`
+- **Source & Issues:** [GitHub Repository](https://github.com/NasivaTR/ItemListExporter.OpenMod)
+
 ## License & Disclaimer
 
 Licensed under the **[MIT License](./LICENSE)**. Provided **"as is"**, without warranty or liability of any kind.

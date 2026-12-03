@@ -23,7 +23,7 @@ Running a modded Unturned server makes it hard to keep track of hundreds or thou
 
 ## Download
 
-- Click **[Releases](https://github.com/NasivaTR/ItemListExporter.OpenMod/releases/latest)** on GitHub (or open the **[release/](./release)** folder) to download **`ItemListExporter.OpenMod.dll`** or **`ItemListExporter.OpenMod-v1.0.0.zip`**.
+- Click **[Releases](https://github.com/NasivaTR/ItemListExporter.OpenMod/releases/latest)** on GitHub to download **`ItemListExporter.OpenMod.dll`** or **`ItemListExporter.OpenMod-v1.0.0.zip`**.
 - Only the single `ItemListExporter.OpenMod.dll` file is needed — no extra libraries required.
 
 ---
@@ -58,7 +58,7 @@ openmod install ItemListExporter.OpenMod
 
 ### Option 2: Manual Installation
 
-1. Download **`ItemListExporter.OpenMod.dll`** from the **[Releases](https://github.com/NasivaTR/ItemListExporter.OpenMod/releases/latest)** page (or [`release/`](./release)).
+1. Download **`ItemListExporter.OpenMod.dll`** from the **[Releases](https://github.com/NasivaTR/ItemListExporter.OpenMod/releases/latest)** page.
 2. Place it inside your OpenMod plugins folder:
    ```text
    U3DS/Servers/<YourServer>/OpenMod/plugins/ItemListExporter.OpenMod.dll

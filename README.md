@@ -1,19 +1,19 @@
-# 📦 ItemListExporter.OpenMod
+# ItemListExporter.OpenMod
 
 **Export every vanilla and Workshop item on your server to TXT, CSV and a searchable HTML catalog.**
 
 ![OpenMod](https://img.shields.io/badge/OpenMod-3.8%2B-7c3aed?style=for-the-badge) [![NuGet](https://img.shields.io/nuget/v/ItemListExporter.OpenMod?style=for-the-badge&color=16a34a)](https://www.nuget.org/packages/ItemListExporter.OpenMod) [![License](https://img.shields.io/badge/License-MIT-64748b?style=for-the-badge)](https://github.com/NasivaTR/ItemListExporter.OpenMod/blob/main/LICENSE)
 
-[**⬇️ Download**](https://github.com/NasivaTR/ItemListExporter.OpenMod/releases/latest) · [RocketMod version](https://github.com/NasivaTR/ItemListExporter)
+[**Download**](https://github.com/NasivaTR/ItemListExporter.OpenMod/releases/latest) · [RocketMod version](https://github.com/NasivaTR/ItemListExporter)
 
-## ✨ Features
+## Features
 
 - Runs by itself after the server and Workshop mods finish loading, then unloads.
 - `items.txt`, `items.csv`, `workshop_mods.txt` and a dark-mode `items.html` catalog.
 - Catalog with live search, filters, Basic / Advanced view, ID, GUID and `/give` copy buttons.
 - Optional Discord webhook summary.
 
-## ⚡ Setup
+## Setup
 
 ```text
 openmod install ItemListExporter.OpenMod
@@ -22,7 +22,7 @@ openmod reload
 
 Settings are created in `OpenMod/plugins/ItemListExporter.OpenMod/`. Manual install: put the DLL files from [Releases](https://github.com/NasivaTR/ItemListExporter.OpenMod/releases/latest) into `OpenMod/plugins/`.
 
-## 🎮 Commands
+## Commands
 
 | Command | Permission | What it does |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Permission example:
 - ItemListExporter.OpenMod:commands.exportitems
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 `config.yaml`
 
@@ -63,7 +63,7 @@ enableWebhook: false
 webhookUrl: ""
 ```
 
-## 💬 Translations
+## Translations
 
 `translations.yaml`
 
@@ -76,12 +76,12 @@ commands:
     failed: "Export failed: {Error}"
 ```
 
-## 📌 Good to Know
+## Good to Know
 
 - Files are written to `OpenMod/plugins/ItemListExporter.OpenMod/Exports/`.
 - To use `/exportitems`, set `autoUnloadAfterExport` to `false`.
 
-## 🤝 Support & Contact
+## Support & Contact
 
 Discord: `nasiva` · [Report an issue](https://github.com/NasivaTR/ItemListExporter.OpenMod/issues)
 

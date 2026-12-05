@@ -1,0 +1,10 @@
+debugMode: false
+exportOnStartup: true
+autoUnloadAfterExport: true
+exportTxt: true
+exportCsv: true
+exportHtml: true
+exportWorkshopList: true
+sortBy: Id
+enableWebhook: false
+webhookUrl: ""

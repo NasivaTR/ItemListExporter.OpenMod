@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ItemListExporter.OpenMod</AssemblyName>
+    <RootNamespace>ItemListExporter.OpenMod</RootNamespace>
+    <PackageId>ItemListExporter.OpenMod</PackageId>
+    <Version>1.0.1</Version>
+    <Authors>Nasiva</Authors>
+    <Description>Unturned OpenMod plugin that exports all loaded Vanilla and Steam Workshop items into TXT, CSV, a Workshop Mods summary, and an interactive 2-tab (Basic/Advanced) dark-mode HTML catalog with search, filters, ID/GUID copy tools, and optional Discord webhook notifications. Author: Nasiva | Discord: nasiva</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>openmod openmod-plugin unturned</PackageTags>
+    <PackageProjectUrl>https://github.com/NasivaTR/ItemListExporter.OpenMod</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/NasivaTR/ItemListExporter.OpenMod</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>$(NoWarn);NU1701</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <EmbeddedResource Include="config.yaml" />
+    <EmbeddedResource Include="translations.yaml" />
+    <EmbeddedResource Include="Resources\catalog.html" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenMod.Unturned" Version="3.8.10" ExcludeAssets="runtime" />
+    <PackageReference Include="RestoreMonarchy.UnturnedRedist" Version="3.26.3.16" ExcludeAssets="runtime" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>

@@ -7,7 +7,7 @@
     <AssemblyName>ItemListExporter.OpenMod</AssemblyName>
     <RootNamespace>ItemListExporter.OpenMod</RootNamespace>
     <PackageId>ItemListExporter.OpenMod</PackageId>
-    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
     <Authors>Nasiva</Authors>
     <Description>Unturned OpenMod plugin that exports all loaded Vanilla and Steam Workshop items into TXT, CSV, a Workshop Mods summary, and an interactive 2-tab (Basic/Advanced) dark-mode HTML catalog with search, filters, ID/GUID copy tools, and optional Discord webhook notifications. Author: Nasiva | Discord: nasiva</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
